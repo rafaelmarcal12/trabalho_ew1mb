@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Final - Rafael Marçal</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow">
+        <div class="container">
+            <a class="navbar-brand" href="#">Guia das Aves</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="text-center py-5 bg-white mb-4">
+        <h1 class="display-4">Guia das Calopsitas e Periquitos</h1>
+        <p class="lead">Informações essenciais para o seu pet</p>
+    </header>
+
+    <main class="container">
+        <section id="sobre" class="mb-5 p-4 bg-white rounded shadow-sm">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h2>Apresentação</h2>
+                    <p>Este projeto apresenta informações sobre aves domésticas, focando em cuidados e variedades.</p>
+                </div>
+                <div class="col-md-6 text-center">
+                    <img src="img/periquito-sobre.jpg" alt="Apresentação" class="img-fluid rounded shadow">
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria" class="mb-5">
+            <h2 class="text-center mb-4">Galeria</h2>
+            <div class="row g-3">
+                <div class="col-md-4"><img src="img/galeria-1.jpg" class="img-fluid rounded shadow-sm w-100" alt="Foto 1"></div>
+                <div class="col-md-4"><img src="img/galeria-2.jpg" class="img-fluid rounded shadow-sm w-100" alt="Foto 2"></div>
+                <div class="col-md-4"><img src="img/galeria-3.jpg" class="img-fluid rounded shadow-sm w-100" alt="Foto 3"></div>
+            </div>
+        </section>
+
+        <section class="row mb-5">
+            <div class="col-md-6">
+                <h3>Cuidados Necessários</h3>
+                <ul class="list-group mb-4">
+                    <li class="list-group-item">Alimentação balanceada</li>
+                    <li class="list-group-item">Troca de água diária</li>
+                    <li class="list-group-item">Higiene da gaiola</li>
+                    <li class="list-group-item">Brinquedos de madeira</li>
+                    <li class="list-group-item">Atenção e carinho</li>
+                </ul>
+            </div>
+            <div class="col-md-6">
+                <h3>Variedades</h3>
+                <div class="table-responsive">
+                    <table class="table table-striped table-hover border">
+                        <thead class="table-dark">
+                            <tr><th>Espécie</th><th>Mutação</th><th>Origem</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Calopsita</td><td>Lutino</td><td>Austrália</td></tr>
+                            <tr><td>Periquito</td><td>Australiano</td><td>Austrália</td></tr>
+                            <tr><td>Calopsita</td><td>Albino</td><td>Cativeiro</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section id="video" class="mb-5 text-center">
+            <h2 class="mb-3">Vídeo Informativo</h2>
+            <div class="ratio ratio-16x9 mx-auto" style="max-width: 600px;">
+                <video controls>
+                    <source src="videos/periquito_video.mp4" type="video/mp4">
+                    <track src="videos/legenda.vtt" kind="subtitles" srclang="pt" label="Português" default>
+                </video>
+            </div>
+        </section>
+
+        <section id="contato" class="mb-5 p-4 bg-white rounded shadow-sm">
+            <h2 class="mb-4 text-center">Entre em Contato</h2>
+            <form class="mx-auto" style="max-width: 500px;">
+                <div class="mb-3">
+                    <label class="form-label">Nome:</label>
+                    <input type="text" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">E-mail:</label>
+                    <input type="email" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Mensagem:</label>
+                    <textarea class="form-control" rows="3" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary w-100">Enviar Mensagem</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-3">
+        <p class="mb-0">&copy; 2026 - RAFAEL FARIA SANTOS MARCAL</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
